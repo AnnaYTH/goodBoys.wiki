@@ -8,4 +8,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* index on `username, unique:true`
+* `has_many relationships`
+
+
 
