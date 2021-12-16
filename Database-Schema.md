@@ -12,7 +12,7 @@
 * `has_many reviews`
 
 
-#`relationships`
+# `relationships`
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
@@ -24,7 +24,7 @@
 * joins table for users on author_id and relationships on relationship id
 
 
-#`reviews`
+# `reviews`
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
@@ -35,7 +35,7 @@
 | `updated_at` | datetime | not null |
 
 
-#`friends`
+# `friends`
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
