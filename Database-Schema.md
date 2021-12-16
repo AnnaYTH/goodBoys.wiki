@@ -16,7 +16,7 @@
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `relationship_id` | string | not null |
+| `review_id` | string | not null |
 | `author_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
