@@ -12,7 +12,7 @@
 * `has_many reviews`
 
 
-# `relationship`
+# `relationships`
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
