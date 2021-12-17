@@ -29,3 +29,4 @@
 
 ## Bonus
 * Users can search for other users
+* Users can comment on other reviews
