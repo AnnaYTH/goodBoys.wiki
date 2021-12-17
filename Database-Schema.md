@@ -12,28 +12,28 @@
 * `has_many reviews`
 
 
-# `relationships`
+# `relationship`
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `review_id` | string | not null |
-| `author_id` | integer | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+| `name` | string | not null |
+| `relationship_type` | string | not null |
+| `relationship_definition` | integer | not null |
+| `average rating`| float | not null |
 
-* joins table for users on author_id and relationships on relationship id
-
+* akin to "book" 
 
 # `reviews`
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `name` | string | not null |
+| `reviewer_id` | string | not null |
 | `rating` | integer | not null |
 | `review` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* joins review_id to user_id
 
 # `friends`
 | Column Name | Data Type | Details |
