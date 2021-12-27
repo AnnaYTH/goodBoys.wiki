@@ -1,4 +1,5 @@
 # MVP List
+description: A way to track, reflect, and organize past relationships.
 
 ## 1. Hosting on Heroku (0.5 days) 
 
