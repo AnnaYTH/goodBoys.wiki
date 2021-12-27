@@ -27,7 +27,8 @@
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `reviewer_id` | string | not null |
+| `reviewer_id` | integer | not null |
+| `relationship_type | integer | not null |
 | `rating` | integer | not null |
 | `review` | text | not null |
 | `created_at` | datetime | not null |
