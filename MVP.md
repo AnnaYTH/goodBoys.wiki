@@ -7,7 +7,13 @@
 * Existing Users can sign in to their account
 * Demo log in to check out the site 
 
-## 3. Logged in users can rate and review their past relationships (1.0 days)
+## 3. Seeding Relationship Archetypes (akin to books) (1.0 days) 
+* Types of relationships (i.e. Mother, Father, boyfriend, sister, brother) 
+* The dictionary definition of said type of relationship
+* Placeholder for name of individual 
+* Placeholder for a user to review and see other users' reviews
+
+## 4. Logged in users can rate and review their past relationships (1.0 days)
 * Relationships will have a five star rating, a body description, a start date, and an end date
 * CRUD functionality 
 * Users can edit and update their past relationships. 
