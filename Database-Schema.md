@@ -16,7 +16,6 @@
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `name` | string | not null |
 | `relationship_type` | string | not null |
 | `relationship_definition` | integer | not null |
 | `average rating`| float | not null |
@@ -30,6 +29,7 @@
 | `id` | integer | not null, primary key |
 | `reviewer_id` | integer | not null |
 | `relationship_type` | integer | not null |
+| `name` | string | not null |
 | `rating` | integer | not null |
 | `review` | text | not null |
 | `created_at` | datetime | not null |
