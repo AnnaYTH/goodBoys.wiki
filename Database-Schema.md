@@ -28,13 +28,14 @@
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `reviewer_id` | integer | not null |
-| `relationship_type | integer | not null |
+| `relationship_type` | integer | not null |
 | `rating` | integer | not null |
 | `review` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* joins review_id to user_id
+* joins reviewer_id to user.id
+* joins relationship_type to relationships.id
 
 # `friends`
 | Column Name | Data Type | Details |
