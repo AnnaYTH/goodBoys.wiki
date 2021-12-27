@@ -22,6 +22,7 @@
 | `average rating`| float | not null |
 
 * akin to "book" 
+* index on `relationship_type, unique:true`
 
 # `reviews`
 | Column Name | Data Type | Details |
