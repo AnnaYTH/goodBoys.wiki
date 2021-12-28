@@ -1,1 +1,16 @@
-tbd
+* Root 
+  - App 
+    - `NavBar`
+       - `NavLinks`
+          - Logo
+          - Home
+          - My Books
+          - Home
+          - Browse
+          - Community 
+          - Search Bar
+          - Notification Bell
+          - Discussions
+          - Inbox
+          - Friends
+          - Profile 
