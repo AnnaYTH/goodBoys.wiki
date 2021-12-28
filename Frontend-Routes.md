@@ -29,7 +29,7 @@ The `NavBar` is not rendered if the user has not logged in.
   - `Login Prompt`
 
 # If logged in: 
-* `/users/:userId
+* `/users/:userId`
   - `profile banner`
   - `user info - asl, birthday, date joined`
   - `user reviews` 
