@@ -14,3 +14,13 @@
           - Inbox
           - Friends
           - Profile 
+    - [ Main Component ]
+
+
+The following routes will be defined in the `App` file and fill render the `[Main Component]`. 
+The `NavBar` is not rendered if the user has not logged in.
+
+# If not logged in: 
+* `/`
+  - `SplashContent`
+     - `Join Prompt`
