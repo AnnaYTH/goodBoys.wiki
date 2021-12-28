@@ -43,3 +43,8 @@ The `NavBar` is not rendered if the user has not logged in.
 * `/relationships/:relationship_id`
   - relationship definition
   - relationship reviews
+* `users/:userId/stats`
+  - each year's progress bar
+  - details
+  - relationships sorted by rating
+  - two highlighted relationships (first of the year and last of the year)
