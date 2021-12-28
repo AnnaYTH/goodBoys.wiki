@@ -32,3 +32,7 @@ The `NavBar` is not rendered if the user has not logged in.
   - `user info - asl, birthday, date joined`
   - `user reviews` 
   - `user recent updates`
+  - `current friend challenge` 
+  - `year in friends`
+  - `friend list`
+  - `quotes`
