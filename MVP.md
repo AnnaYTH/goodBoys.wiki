@@ -38,3 +38,4 @@ A way to track, reflect, and organize past relationships.
 ## Bonus
 * Users can search for other users
 * Users can comment on other reviews
+* Users can like favorite quotes and it will be displayed on their profile.
