@@ -27,6 +27,8 @@ The `NavBar` is not rendered if the user has not logged in.
      - `Join Prompt`
 * `/login`
   - `Login Prompt`
+
+# If logged in: 
 * `/users/:userId
   - `profile banner`
   - `user info - asl, birthday, date joined`
@@ -36,3 +38,8 @@ The `NavBar` is not rendered if the user has not logged in.
   - `year in friends`
   - `friend list`
   - `quotes`
+* `/relationships`
+  - `relationships index`
+* `/relationships/:relationship_id`
+  - relationship definition
+  - relationship reviews
