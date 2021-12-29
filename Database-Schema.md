@@ -41,7 +41,7 @@
 
 * joins `reviewer_id` to `user.id`
 * joins `relationship_type` to `relationships.id`
-* index on 'reviewer_id'
+* index on `reviewer_id`
 
 # `friends`
 | Column Name | Data Type | Details |
