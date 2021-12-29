@@ -9,8 +9,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `username, unique:true`
+* index on `email`
 * `has_many reviews`
+* index on `session_token`
 
 
 # `relationships`
@@ -18,11 +19,13 @@
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `relationship_type` | string | not null |
-| `relationship_definition` | integer | not null |
+| `relationship_definition` | string | not null |
 | `average rating`| float | not null |
 
 * akin to "book" 
 * index on `relationship_type, unique:true`
+* `has many reviews`
+* joins `id` on reviews `relationship_type`
 
 # `reviews`
 | Column Name | Data Type | Details |
@@ -36,16 +39,21 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* joins reviewer_id to user.id
-* joins relationship_type to relationships.id
+* joins `reviewer_id` to `user.id`
+* joins `relationship_type` to `relationships.id`
+* index on 'reviewer_id'
 
 # `friends`
 | Column Name | Data Type | Details |
 |---|---|---|
 | `id` | integer | not null, primary key |
+| `friender_id` | integer | not null |
 | `friend_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* index on 'friend_id'
+* index on `friender_id`
 
 (tables from https://www.tablesgenerator.com/markdown_tables) 
 
